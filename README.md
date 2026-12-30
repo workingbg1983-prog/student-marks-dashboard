@@ -1,2 +1,3 @@
-# student-marks-dashboard
-Interactive student marks dashboard built in Excel using PivotTables, a PivotChart and a Slicer.
+# Student Marks Dashboard
+An interactive dashboard built in Excel using sample data.
+![Dashboard](dashboard.png)
